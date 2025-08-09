@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<h1>E-Commerce Website</h1>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple E-Commerce</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">MyShop</div>
+        <div class="cart" onclick="toggleCart()">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <main>
+        <div class="products">
+            <div class="product" data-id="1">
+                <img src="https://sc04.alicdn.com/kf/Hf03da8104e6e4e78bcc261f8dd005e65O.jpg" alt="Product 1">
+                <h2>Product 1</h2>
+                <p>$10.00</p>
+                <button onclick="addToCart(1, 'Product 1', 10)">Add to Cart</button>
+            </div>
+            <div class="product" data-id="2">
+                <img src="https://campussutra.com/cdn/shop/files/CSMSSRT7198_1_2c714786-7321-4a99-81a7-594e6040db1d.jpg?v=1752325443&width=1080" alt="Product 2">
+                <h2>Product 2</h2>
+                <p>$20.00</p>
+                <button onclick="addToCart(2, 'Product 2', 20)">Add to Cart</button>
+            </div>
+            <div class="product" data-id="3">
+                <img src="https://images.meesho.com/images/products/460053219/d4pzr_512.jpg" alt="Product 3">
+                <h2>Product 3</h2>
+                <p>$15.00</p>
+                <button onclick="addToCart(3, 'Product 3', 15)">Add to Cart</button>
+            </div>
+        </div>
+    </main>
+
+    <div class="cart-popup" id="cart-popup">
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-total">
+            Total: $<span id="cart-total">0</span>
+        </div>
+        <button onclick="checkout()">Checkout</button>
+        <button onclick="toggleCart()">Close</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
